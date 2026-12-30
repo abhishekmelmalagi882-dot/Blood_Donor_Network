@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local secrets (never commit real passwords)
+.streamlit/secrets.toml
+
+# SQLite temporary files
+*.db-wal
+*.db-shm
